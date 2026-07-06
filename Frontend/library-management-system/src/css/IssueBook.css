@@ -1,0 +1,99 @@
+.issue-container{
+    padding:30px;
+    background:#f8fafc;
+    min-height:100vh;
+}
+
+.issue-container h1{
+    margin-bottom:25px;
+    color:#1e293b;
+}
+
+.issue-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+}
+
+.left-panel,
+.right-panel{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.card,
+.info-card{
+    background:#fff;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.card h3,
+.info-card h2{
+    margin-bottom:15px;
+    color:#2563eb;
+}
+
+.card select,
+.card input{
+    width:100%;
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    font-size:15px;
+}
+
+.date-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+}
+
+.date-grid label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:bold;
+}
+
+.issue-btn{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:15px;
+    font-size:17px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.issue-btn:hover{
+    background:#1d4ed8;
+}
+
+.info-card p{
+    margin:12px 0;
+    color:#475569;
+    font-size:15px;
+}
+
+.info-card strong{
+    color:#0f172a;
+}
+
+@media(max-width:900px){
+
+    .issue-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .date-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}

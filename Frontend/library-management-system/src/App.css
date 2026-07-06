@@ -1,0 +1,21 @@
+.main-content{
+
+    margin-left:250px;
+
+    width:calc(100% - 250px);
+
+    min-height:100vh;
+
+    padding:30px;
+
+    background:#f8fafc;
+
+    overflow-x:hidden;
+
+}
+
+.main-content > *:not(:first-child){
+
+    padding:30px;
+
+}

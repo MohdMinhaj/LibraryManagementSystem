@@ -1,0 +1,48 @@
+.dashboard-card{
+
+    background:#ffffff;
+    border-radius:15px;
+    padding:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+    text-align:center;
+
+}
+
+.dashboard-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.card-icon{
+
+    font-size:45px;
+
+}
+
+.card-title{
+
+    margin-top:15px;
+
+    color:#64748b;
+
+    font-size:18px;
+
+    font-weight:600;
+
+}
+
+.card-value{
+
+    margin-top:15px;
+
+    color:#2563eb;
+
+    font-size:40px;
+
+    font-weight:bold;
+
+}
